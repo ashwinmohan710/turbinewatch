@@ -9,10 +9,5 @@ for _ in $(seq 1 60); do
 done
 curl -sf localhost:8000/api/farm | grep -q '"source":"timescaledb"'
 curl -sf localhost:8000/api/frames | python3 -c "import json,sys; d=json.load(sys.stdin); assert len(d['times']) > 1000"
-query='{"from":"1597881600000","to":"1600300800000","queries":[{"refId":"A","datasource":{"uid":"farm"},"format":"table","rawQuery":true,"rawSql":"SELECT count(*) AS n FROM scada"}]}'
-curl -sf -H 'Content-Type: application/json' -d "$query" localhost:3000/api/ds/query | python3 -c "import json,sys; n=json.load(sys.stdin)['results']['A']['frames'][0]['data']['values'][0][0]; print('Grafana sees', n, 'rows'); assert n > 10000"
-if command -v google-chrome >/dev/null; then
-  google-chrome --headless=new --no-sandbox --hide-scrollbars --window-size=1400,900 --virtual-time-budget=25000 \
-    --screenshot="$PWD/grafana.png" "http://localhost:3000/d/farm?kiosk&theme=light"
-fi
+python3 ci/check_grafana.py
 docker compose logs app | tail -5

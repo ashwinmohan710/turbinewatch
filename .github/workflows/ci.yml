@@ -32,5 +32,3 @@ jobs:
       - name: TimescaleDB, the app and Grafana together
         timeout-minutes: 10
         run: ci/stack.sh
-      - uses: actions/upload-artifact@v4
-        with: { name: grafana, path: grafana.png }
