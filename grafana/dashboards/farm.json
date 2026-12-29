@@ -1,0 +1,110 @@
+{
+ "uid": "farm",
+ "title": "Kelmarsh replay",
+ "schemaVersion": 39,
+ "time": {
+  "from": "2020-08-20T00:00:00Z",
+  "to": "2020-09-17T00:00:00Z"
+ },
+ "panels": [
+  {
+   "id": 1,
+   "title": "Power by turbine",
+   "type": "timeseries",
+   "datasource": {
+    "type": "grafana-postgresql-datasource",
+    "uid": "farm"
+   },
+   "gridPos": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 8
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "kwatt"
+    },
+    "overrides": []
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "type": "grafana-postgresql-datasource",
+      "uid": "farm"
+     },
+     "format": "time_series",
+     "rawQuery": true,
+     "rawSql": "SELECT time_bucket('1 hour', time) AS time, 'T' || turbine AS metric, avg(power) AS value FROM scada WHERE $__timeFilter(time) GROUP BY 1, 2 ORDER BY 1, 2"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Generator rear bearing, degrees above expected",
+   "type": "timeseries",
+   "datasource": {
+    "type": "grafana-postgresql-datasource",
+    "uid": "farm"
+   },
+   "gridPos": {
+    "x": 0,
+    "y": 8,
+    "w": 24,
+    "h": 8
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "celsius"
+    },
+    "overrides": []
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "type": "grafana-postgresql-datasource",
+      "uid": "farm"
+     },
+     "format": "time_series",
+     "rawQuery": true,
+     "rawSql": "SELECT time_bucket('1 hour', time) AS time, 'T' || turbine AS metric, avg(generator_bearing_rear - expected_generator_bearing_rear) FILTER (WHERE power > 50) AS value FROM scada WHERE $__timeFilter(time) GROUP BY 1, 2 ORDER BY 1, 2"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Alerts in the year",
+   "type": "table",
+   "datasource": {
+    "type": "grafana-postgresql-datasource",
+    "uid": "farm"
+   },
+   "gridPos": {
+    "x": 0,
+    "y": 16,
+    "w": 24,
+    "h": 8
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "none"
+    },
+    "overrides": []
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "type": "grafana-postgresql-datasource",
+      "uid": "farm"
+     },
+     "format": "table",
+     "rawQuery": true,
+     "rawSql": "SELECT time, turbine, component, round(peak::numeric, 1) AS degrees_over, coalesce(logged, 'nothing logged') AS operator_log FROM alert ORDER BY time"
+    }
+   ]
+  }
+ ]
+}

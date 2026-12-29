@@ -1,0 +1,539 @@
+{
+ "trained_on": "Kelmarsh_SCADA_2019_3085.zip",
+ "watched": "Kelmarsh_SCADA_2020_3086.zip",
+ "replay": {
+  "from": "2020-08-20T00:00:00+00:00",
+  "to": "2020-09-17T00:00:00+00:00"
+ },
+ "limits": {
+  "1": {
+   "main_bearing_front": 4.0,
+   "main_bearing_rear": 4.0,
+   "gear_oil": 4.0,
+   "gear_oil_inlet": 4.0,
+   "generator_bearing_front": 4.0,
+   "generator_bearing_rear": 4.0,
+   "stator": 4.0,
+   "transformer": 4.0
+  },
+  "2": {
+   "main_bearing_front": 4.0,
+   "main_bearing_rear": 4.0,
+   "gear_oil": 4.0,
+   "gear_oil_inlet": 4.0,
+   "generator_bearing_front": 4.0,
+   "generator_bearing_rear": 4.0,
+   "stator": 4.0,
+   "transformer": 4.0
+  },
+  "3": {
+   "main_bearing_front": 4.0,
+   "main_bearing_rear": 4.0,
+   "gear_oil": 4.0,
+   "gear_oil_inlet": 4.0,
+   "generator_bearing_front": 4.0,
+   "generator_bearing_rear": 4.0,
+   "stator": 4.0,
+   "transformer": 4.0
+  },
+  "4": {
+   "main_bearing_front": 4.0,
+   "main_bearing_rear": 4.0,
+   "gear_oil": 4.0,
+   "gear_oil_inlet": 4.0,
+   "generator_bearing_front": 4.0,
+   "generator_bearing_rear": 4.0,
+   "stator": 4.0,
+   "transformer": 4.0
+  },
+  "5": {
+   "main_bearing_front": 4.0,
+   "main_bearing_rear": 4.0,
+   "gear_oil": 4.0,
+   "gear_oil_inlet": 4.0,
+   "generator_bearing_front": 4.0,
+   "generator_bearing_rear": 4.89,
+   "stator": 4.0,
+   "transformer": 4.0
+  },
+  "6": {
+   "main_bearing_front": 4.0,
+   "main_bearing_rear": 4.0,
+   "gear_oil": 4.0,
+   "gear_oil_inlet": 4.0,
+   "generator_bearing_front": 4.0,
+   "generator_bearing_rear": 4.0,
+   "stator": 4.0,
+   "transformer": 4.0
+  }
+ },
+ "signals": [
+  "main_bearing_front",
+  "main_bearing_rear",
+  "gear_oil",
+  "gear_oil_inlet",
+  "generator_bearing_front",
+  "generator_bearing_rear",
+  "stator",
+  "transformer"
+ ],
+ "alerts": [
+  {
+   "turbine": 1,
+   "signal": "generator_bearing_rear",
+   "first_high": "2020-12-09T00:00:00+00:00",
+   "raised": "2020-12-11T00:00:00+00:00",
+   "limit": 4.0,
+   "last": "2020-12-12T00:00:00+00:00",
+   "peak": 14.779920293566724,
+   "logged": null
+  },
+  {
+   "turbine": 1,
+   "signal": "generator_bearing_rear",
+   "first_high": "2020-12-22T00:00:00+00:00",
+   "raised": "2020-12-24T00:00:00+00:00",
+   "limit": 4.0,
+   "last": "2020-12-24T00:00:00+00:00",
+   "peak": 9.581312580287626,
+   "logged": null
+  },
+  {
+   "turbine": 4,
+   "signal": "generator_bearing_rear",
+   "first_high": "2020-01-02T00:00:00+00:00",
+   "raised": "2020-01-04T00:00:00+00:00",
+   "limit": 4.0,
+   "last": "2020-01-04T00:00:00+00:00",
+   "peak": 15.108815387661142,
+   "logged": null
+  },
+  {
+   "turbine": 4,
+   "signal": "generator_bearing_rear",
+   "first_high": "2020-08-28T00:00:00+00:00",
+   "raised": "2020-08-30T00:00:00+00:00",
+   "limit": 4.0,
+   "last": "2020-09-03T00:00:00+00:00",
+   "peak": 19.25069893661616,
+   "logged": null
+  },
+  {
+   "turbine": 4,
+   "signal": "generator_bearing_rear",
+   "first_high": "2020-12-09T00:00:00+00:00",
+   "raised": "2020-12-11T00:00:00+00:00",
+   "limit": 4.0,
+   "last": "2020-12-12T00:00:00+00:00",
+   "peak": 12.218193983353238,
+   "logged": null
+  },
+  {
+   "turbine": 6,
+   "signal": "generator_bearing_rear",
+   "first_high": "2020-02-07T00:00:00+00:00",
+   "raised": "2020-02-09T00:00:00+00:00",
+   "limit": 4.0,
+   "last": "2020-02-11T00:00:00+00:00",
+   "peak": 9.673983765987304,
+   "logged": null
+  }
+ ],
+ "stops": [
+  {
+   "turbine": 1,
+   "at": "2020-08-22T06:11:37+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 1,
+   "at": "2020-08-22T09:01:05+00:00",
+   "message": "Uncontrolled yaw movement",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 1,
+   "at": "2020-08-25T07:30:41+00:00",
+   "message": "Park master stop",
+   "category": "Requested Shutdown"
+  },
+  {
+   "turbine": 1,
+   "at": "2020-08-25T14:58:58+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 1,
+   "at": "2020-08-25T15:02:58+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 1,
+   "at": "2020-08-25T15:07:29+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 1,
+   "at": "2020-08-25T16:09:44+00:00",
+   "message": "Tower oscillation X level 2",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 1,
+   "at": "2020-09-02T06:00:00+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 1,
+   "at": "2020-09-09T07:19:53+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 1,
+   "at": "2020-09-16T07:19:46+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 2,
+   "at": "2020-08-20T06:16:03+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 2,
+   "at": "2020-08-25T07:30:41+00:00",
+   "message": "Park master stop",
+   "category": "Requested Shutdown"
+  },
+  {
+   "turbine": 2,
+   "at": "2020-08-25T14:55:30+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 2,
+   "at": "2020-08-25T14:59:30+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 2,
+   "at": "2020-08-25T15:03:30+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 2,
+   "at": "2020-08-26T02:43:04+00:00",
+   "message": "Drive train monitor level 2",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 2,
+   "at": "2020-09-02T06:00:00+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 2,
+   "at": "2020-09-09T07:11:12+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 2,
+   "at": "2020-09-16T07:21:07+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 3,
+   "at": "2020-08-20T13:45:12+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 3,
+   "at": "2020-08-24T14:16:35+00:00",
+   "message": "Cable autounwind",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 3,
+   "at": "2020-08-25T07:30:42+00:00",
+   "message": "Park master stop",
+   "category": "Requested Shutdown"
+  },
+  {
+   "turbine": 3,
+   "at": "2020-08-25T15:06:58+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 3,
+   "at": "2020-08-25T15:10:58+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 3,
+   "at": "2020-09-02T06:00:00+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 3,
+   "at": "2020-09-09T06:19:31+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 3,
+   "at": "2020-09-16T06:19:21+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-21T07:00:30+00:00",
+   "message": "Frequency converter error",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-21T07:14:47+00:00",
+   "message": "Frequency converter error",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-21T07:31:10+00:00",
+   "message": "Frequency converter error",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-21T08:21:08+00:00",
+   "message": "Frequency converter error",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-21T08:35:32+00:00",
+   "message": "Frequency converter error",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-21T08:50:02+00:00",
+   "message": "Frequency converter error",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-23T09:26:08+00:00",
+   "message": "Manual stop - on site",
+   "category": "Scheduled Maintenance"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-23T09:31:44+00:00",
+   "message": "Manual stop - on site",
+   "category": "Scheduled Maintenance"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-23T09:39:58+00:00",
+   "message": "Manual stop - on site",
+   "category": "Scheduled Maintenance"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-24T13:57:10+00:00",
+   "message": "Cable autounwind",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-25T07:30:41+00:00",
+   "message": "Park master stop",
+   "category": "Requested Shutdown"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-25T15:21:22+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-08-25T17:00:30+00:00",
+   "message": "Tower oscillation Y level 1",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-09-01T14:34:47+00:00",
+   "message": "Cable autounwind",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-09-02T06:00:00+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-09-09T07:26:43+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 4,
+   "at": "2020-09-16T07:26:32+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 5,
+   "at": "2020-08-25T07:30:41+00:00",
+   "message": "Park master stop",
+   "category": "Requested Shutdown"
+  },
+  {
+   "turbine": 5,
+   "at": "2020-08-25T15:01:12+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 5,
+   "at": "2020-08-25T15:05:12+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 5,
+   "at": "2020-08-25T15:09:12+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 5,
+   "at": "2020-08-25T15:13:12+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 5,
+   "at": "2020-09-02T06:00:00+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 5,
+   "at": "2020-09-09T06:32:59+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 5,
+   "at": "2020-09-15T15:17:31+00:00",
+   "message": "Cable autounwind",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 5,
+   "at": "2020-09-16T06:32:48+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-08-20T06:10:40+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-08-24T03:53:56+00:00",
+   "message": "Tower oscillation X level 1",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-08-24T09:15:20+00:00",
+   "message": "Cable autounwind",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-08-25T07:30:42+00:00",
+   "message": "Park master stop",
+   "category": "Requested Shutdown"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-08-25T15:20:05+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-08-25T15:24:05+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-08-25T15:28:07+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-08-25T15:32:07+00:00",
+   "message": "Frequency converter not ready",
+   "category": "Forced outage"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-09-01T14:12:11+00:00",
+   "message": "Cable autounwind",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-09-02T06:00:00+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-09-09T06:43:45+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  },
+  {
+   "turbine": 6,
+   "at": "2020-09-16T06:43:35+00:00",
+   "message": "Battery test",
+   "category": "Technical Standby"
+  }
+ ],
+ "logged_part_faults": {
+  "Overload generator fan 1": 12,
+  "Overload generator fan 2": 6,
+  "Overload generator fan 3": 6
+ }
+}
